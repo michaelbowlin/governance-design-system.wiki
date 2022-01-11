@@ -1,5 +1,8 @@
 ---
-title: "Bear Dog"
+eleventyNavigation:
+    key: beardog
+    title: BearDog
+    order: 1
 ---
 
-Bear Dog
+Bear Dog Page

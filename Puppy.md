@@ -1,5 +1,0 @@
----
-title: "Puppy"
----
-
-Puppy Page
