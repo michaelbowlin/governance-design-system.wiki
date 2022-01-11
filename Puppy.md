@@ -1,5 +1,5 @@
 ---
-tile: "Puppy"
+title: "Puppy"
 ---
 
 Puppy Page
